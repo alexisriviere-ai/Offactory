@@ -2,7 +2,9 @@
 
 Application Windows pour la fabrication de plénums, la tôlerie, le dessin libre, le nesting, les étiquettes atelier et les plans d’assemblage chantier.
 
-**[Télécharger l’installateur Windows OF FACTORY 2.2.34](https://github.com/alexisriviere-ai/Offactory/releases/download/v2.2.34/OF-Factory-Setup-2.2.34.exe)**
+**[Télécharger l’installateur Windows OF FACTORY 2.2.35](https://github.com/alexisriviere-ai/Offactory/releases/download/v2.2.35/OF-Factory-Setup-2.2.35.exe)**
+
+Dans le chiffrage des gaines rectangulaires, chaque extrémité réglée sur **Fond** ajoute le prix d’un bouchon de même section, matière et épaisseur. [Voir la version 2.2.35](https://github.com/alexisriviere-ai/Offactory/releases/tag/v2.2.35).
 
 Les plénums de grille disposent de l’option **Moulure clips**, avec un bord tombé de 10 mm désactivable séparément. La fiche atelier affiche un aperçu téléchargeable, des schémas cotés, le détail des moulures et le retrait d’isolant. [Voir la version 2.2.34](https://github.com/alexisriviere-ai/Offactory/releases/tag/v2.2.34).
 
